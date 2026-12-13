@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.27.0 - 2026-12-13
+
+### :rocket: Added
+
+- `tracecov.toml` and `[tool.tracecov]` in `pyproject.toml` for the CLI and every test runner integration.
+- SVG coverage badge for READMEs: `--badge` and `--badge-metric` in the CLI, the `badge` format in the pytest plugin and Schemathesis, `CoverageMap.save_badge` in Python, `saveBadge` and the `badge` report option in JavaScript, `[reports.badge]` in `tracecov.toml`, also read by the Robot Framework listener.
+
+### :wastebasket: Deprecated
+
+- `tracecov_*` pytest ini options; move them to `tracecov.toml`.
+
+### :bug: Fixed
+
+- Response keywords reported as violated inside `anyOf` and `oneOf` branches the response did not take.
+- Operation errors for Swagger 2.0 and Open API 3.0 schemas with repeated `enum` values.
+
 ## 0.26.2 - 2026-11-24
 
 ### :wrench: Changed
