@@ -1,0 +1,33 @@
+name: Coverage badge
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-26.04
+    defaults:
+      run:
+        working-directory: examples/coverage-badge
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked --dev
+      - run: uv run pytest --tracecov-format=text,badge --tracecov-report-badge-path=coverage-badge.svg
+      - name: Publish the coverage badge
+        # A missed threshold fails the tests; the badge still shows it.
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && hashFiles('examples/coverage-badge/coverage-badge.svg') != '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin tracecov-badge && git worktree add badge FETCH_HEAD || git worktree add --orphan -b tracecov-badge badge
+          cp coverage-badge.svg badge/
+          cd badge
+          git add coverage-badge.svg
+          git diff --cached --quiet || (git commit -m "Update coverage badge" && git push origin HEAD:tracecov-badge)
