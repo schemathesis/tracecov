@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="20" role="img" aria-label="API Coverage: 4.7%">
+<title>API Coverage: 4.7%</title>
+<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+<clipPath id="r"><rect width="142" height="20" rx="3" fill="#fff"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="102" height="20" fill="#555"/>
+<rect x="102" width="40" height="20" fill="#e05d44"/>
+<rect width="142" height="20" fill="url(#s)"/>
+</g>
+<svg x="5" y="3" width="14" height="14" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="3" rx="1.5" fill="#51cd78"/><rect x="2" y="10.5" width="14" height="3" rx="1.5" fill="#f5b74c"/><rect x="2" y="16.5" width="9" height="3" rx="1.5" fill="#f76f61"/></svg>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" text-rendering="geometricPrecision">
+<text aria-hidden="true" x="59.5" y="15" fill="#010101" fill-opacity=".3" textLength="75">API Coverage</text>
+<text x="59.5" y="14" textLength="75">API Coverage</text>
+<text aria-hidden="true" x="122" y="15" fill="#010101" fill-opacity=".3" textLength="30">4.7%</text>
+<text x="122" y="14" textLength="30">4.7%</text>
+</g>
+</svg>
