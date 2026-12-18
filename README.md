@@ -81,7 +81,7 @@ Your test suite works the same way: send its requests through the tracked sessio
 | Suggested requests for the keywords your tests missed | | yes |
 | MCP server for coding agents | | yes |
 
-Community is free for internal use, commercial included, under the [TraceCov Community License](LICENSE). For Professional, write to [info@tracecov.sh](mailto:info@tracecov.sh). Full comparison: [Community vs Professional](https://docs.tracecov.sh/editions/).
+Community is free for internal use, commercial included, and for open-source projects, and you may publish its reports, under the [TraceCov Community License](LICENSE). For Professional, write to [info@tracecov.sh](mailto:info@tracecov.sh). Full comparison: [Community vs Professional](https://docs.tracecov.sh/editions/).
 
 ## Where to ask what
 
